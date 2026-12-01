@@ -3,6 +3,7 @@
   "name": "Radio Atlas Lite",
   "description": "Launch the lightweight Radio Atlas world-radio app from DankBar.",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "Al Amin",
   "type": "widget",
   "capabilities": [

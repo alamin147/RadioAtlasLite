@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -38,7 +39,7 @@ PluginComponent {
             implicitWidth: root.iconSize
             implicitHeight: root.iconSize
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: "radio"
                 size: root.iconSize
@@ -52,7 +53,7 @@ PluginComponent {
             implicitWidth: root.iconSize
             implicitHeight: root.iconSize
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: "radio"
                 size: root.iconSize
